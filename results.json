@@ -1,0 +1,2122 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--headed",
+      "--project",
+      "chromium"
+    ],
+    "configFile": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\playwright.config.ts",
+    "rootDir": "C:/Users/Rajeev Kesharwani/IdeaProjects/MCP_project_Playwright/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 6
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/Rajeev Kesharwani/IdeaProjects/MCP_project_Playwright/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 6
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/Rajeev Kesharwani/IdeaProjects/MCP_project_Playwright/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.61.1",
+    "workers": 6,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "login.spec.ts",
+      "file": "login.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Login and Dashboard Verification",
+          "file": "login.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should not allow login with invalid credentials",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\login.spec.ts",
+                        "line": 5,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:51:24.364Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\login.spec.ts",
+                            "line": 5,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-57aca134e7eb153b4a6e",
+              "file": "login.spec.ts",
+              "line": 5,
+              "column": 8
+            },
+            {
+              "title": "should allow a user to log in successfully",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 1,
+                      "status": "timedOut",
+                      "duration": 35115,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\login.spec.ts",
+                            "column": 16,
+                            "line": 19
+                          },
+                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 17 |\u001b[39m   test(\u001b[32m'should allow a user to log in successfully'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 18 |\u001b[39m     \u001b[90m// Increased timeout for navigation\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 19 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m60000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 20 |\u001b[39m\n \u001b[90m 21 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'Admin'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 22 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'admin123'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\login.spec.ts:19:16\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:51:24.922Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\login-Login-and-Dashboard--75aef-user-to-log-in-successfully-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-18af88fa7073bb45a062",
+              "file": "login.spec.ts",
+              "line": 17,
+              "column": 7
+            },
+            {
+              "title": "should display main menu functions after successful login",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 2,
+                      "status": "timedOut",
+                      "duration": 35129,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\login.spec.ts",
+                            "column": 16,
+                            "line": 32
+                          },
+                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 30 |\u001b[39m   test(\u001b[32m'should display main menu functions after successful login'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 31 |\u001b[39m     \u001b[90m// Increased timeout for navigation\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 32 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m60000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 33 |\u001b[39m\n \u001b[90m 34 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Username'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'Admin'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 35 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Password'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'admin123'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\login.spec.ts:32:16\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:51:24.918Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\login-Login-and-Dashboard--9c942-ions-after-successful-login-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-f5fff4ff098533766230",
+              "file": "login.spec.ts",
+              "line": 30,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "shopsy.spec.ts",
+      "file": "shopsy.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "E-commerce Demo Data-Driven Tests",
+          "file": "shopsy.spec.ts",
+          "line": 26,
+          "column": 6,
+          "specs": [
+            {
+              "title": "HOME_001: Verify homepage loads successfully",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 3,
+                      "status": "timedOut",
+                      "duration": 30570,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "column": 18,
+                            "line": 34
+                          },
+                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://ecommerce-playground.lambdatest.io/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 32 |\u001b[39m\n \u001b[90m 33 |\u001b[39m       \u001b[90m// Navigate to the stable demo site before each test\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 34 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 35 |\u001b[39m\n \u001b[90m 36 |\u001b[39m       \u001b[36mswitch\u001b[39m (tc[\u001b[32m'TC ID'\u001b[39m]) {\n \u001b[90m 37 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts:34:18\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:51:24.922Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-f7d15-homepage-loads-successfully-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-f7d15-homepage-loads-successfully-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-717488506f84f5fcfe0e",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            },
+            {
+              "title": "HEAD_002: Verify clicking logo navigates to homepage",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 4,
+                      "status": "timedOut",
+                      "duration": 30492,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "column": 18,
+                            "line": 34
+                          },
+                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://ecommerce-playground.lambdatest.io/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 32 |\u001b[39m\n \u001b[90m 33 |\u001b[39m       \u001b[90m// Navigate to the stable demo site before each test\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 34 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 35 |\u001b[39m\n \u001b[90m 36 |\u001b[39m       \u001b[36mswitch\u001b[39m (tc[\u001b[32m'TC ID'\u001b[39m]) {\n \u001b[90m 37 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts:34:18\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:51:24.960Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-e9a79--logo-navigates-to-homepage-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-e9a79--logo-navigates-to-homepage-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-fe5f47bd4f4f43694038",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            },
+            {
+              "title": "HEAD_003: Verify search box is displayed",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 5,
+                      "status": "timedOut",
+                      "duration": 36835,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "column": 18,
+                            "line": 34
+                          },
+                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://ecommerce-playground.lambdatest.io/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 32 |\u001b[39m\n \u001b[90m 33 |\u001b[39m       \u001b[90m// Navigate to the stable demo site before each test\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 34 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 35 |\u001b[39m\n \u001b[90m 36 |\u001b[39m       \u001b[36mswitch\u001b[39m (tc[\u001b[32m'TC ID'\u001b[39m]) {\n \u001b[90m 37 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts:34:18\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:51:24.947Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-f5621-ify-search-box-is-displayed-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-cc5d731035fb1a9ee4df",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            },
+            {
+              "title": "HEAD_004: Verify Login option is displayed",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 30556,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "column": 18,
+                            "line": 34
+                          },
+                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://ecommerce-playground.lambdatest.io/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 32 |\u001b[39m\n \u001b[90m 33 |\u001b[39m       \u001b[90m// Navigate to the stable demo site before each test\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 34 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 35 |\u001b[39m\n \u001b[90m 36 |\u001b[39m       \u001b[36mswitch\u001b[39m (tc[\u001b[32m'TC ID'\u001b[39m]) {\n \u001b[90m 37 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts:34:18\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:51:24.947Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-0ff73-y-Login-option-is-displayed-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-0ff73-y-Login-option-is-displayed-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-e9a10bce98425dc46760",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            },
+            {
+              "title": "HEAD_005: Verify Cart icon is displayed",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 3,
+                      "status": "timedOut",
+                      "duration": 30772,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "column": 47,
+                            "line": 60
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#cart')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#cart')\u001b[22m\n\n\n\u001b[0m \u001b[90m 58 |\u001b[39m\n \u001b[90m 59 |\u001b[39m         \u001b[36mcase\u001b[39m \u001b[32m'HEAD_005'\u001b[39m\u001b[33m:\u001b[39m \u001b[90m// Verify Cart icon is displayed\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 60 |\u001b[39m           \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'#cart'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 61 |\u001b[39m           \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 62 |\u001b[39m\n \u001b[90m 63 |\u001b[39m         \u001b[36mcase\u001b[39m \u001b[32m'NAV_006'\u001b[39m\u001b[33m:\u001b[39m \u001b[90m// Verify a category opens (using 'Components' as an example)\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts:60:47\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:51:57.236Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-354c2-rify-Cart-icon-is-displayed-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-354c2-rify-Cart-icon-is-displayed-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-4c67a3bb2179e5778da8",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            },
+            {
+              "title": "NAV_006: Verify Women category opens",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 4,
+                      "status": "timedOut",
+                      "duration": 30812,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "column": 64,
+                            "line": 64
+                          },
+                          "message": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('link', { name: 'Components' })\u001b[22m\n\u001b[2m    - locator resolved to <a class=\"icon-left both nav-link\" href=\"https://ecommerce-playground.lambdatest.io/index.php?route=product/category&path=25\">…</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - element is outside of the viewport\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - element is outside of the viewport\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    20 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - element is outside of the viewport\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n\n\u001b[0m \u001b[90m 62 |\u001b[39m\n \u001b[90m 63 |\u001b[39m         \u001b[36mcase\u001b[39m \u001b[32m'NAV_006'\u001b[39m\u001b[33m:\u001b[39m \u001b[90m// Verify a category opens (using 'Components' as an example)\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 64 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Components'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 65 |\u001b[39m           \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'heading'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Components'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 66 |\u001b[39m           \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 67 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts:64:64\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:51:57.237Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-9cbb3-Verify-Women-category-opens-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-9cbb3-Verify-Women-category-opens-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-d0a3b20a4cc6925f9b29",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            },
+            {
+              "title": "NAV_007: Verify Men category opens",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Test case implementation not found for TC ID: NAV_007",
+                      "location": {
+                        "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                        "line": 92,
+                        "column": 16
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 35351,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:51:57.290Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Test case implementation not found for TC ID: NAV_007",
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "line": 92,
+                            "column": 16
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-38b01-7-Verify-Men-category-opens-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-38b01-7-Verify-Men-category-opens-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-79a780f094fd0ef1bd31",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            },
+            {
+              "title": "NAV_008: Verify Kids category opens",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Test case implementation not found for TC ID: NAV_008",
+                      "location": {
+                        "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                        "line": 92,
+                        "column": 16
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 2,
+                      "status": "skipped",
+                      "duration": 22904,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:52:02.427Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Test case implementation not found for TC ID: NAV_008",
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "line": 92,
+                            "column": 16
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-05335--Verify-Kids-category-opens-chromium\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-79f1332b2bcef4090aea",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            },
+            {
+              "title": "NAV_009: Verify Footwear category opens",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Test case implementation not found for TC ID: NAV_009",
+                      "location": {
+                        "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                        "line": 92,
+                        "column": 16
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 10,
+                      "parallelIndex": 1,
+                      "status": "skipped",
+                      "duration": 28128,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:52:03.290Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Test case implementation not found for TC ID: NAV_009",
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "line": 92,
+                            "column": 16
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-d115c-ify-Footwear-category-opens-chromium\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-fa90bc8022cb893f41ec",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            },
+            {
+              "title": "NAV_010: Verify Beauty category opens",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Test case implementation not found for TC ID: NAV_010",
+                      "location": {
+                        "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                        "line": 92,
+                        "column": 16
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 11,
+                      "parallelIndex": 5,
+                      "status": "skipped",
+                      "duration": 30104,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:52:05.563Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Test case implementation not found for TC ID: NAV_010",
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "line": 92,
+                            "column": 16
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-b773f-erify-Beauty-category-opens-chromium\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-c9a78fef282ddc711e42",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            },
+            {
+              "title": "NAV_011: Verify Accessories category opens",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 2,
+                      "status": "timedOut",
+                      "duration": 31562,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "column": 18,
+                            "line": 34
+                          },
+                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://ecommerce-playground.lambdatest.io/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 32 |\u001b[39m\n \u001b[90m 33 |\u001b[39m       \u001b[90m// Navigate to the stable demo site before each test\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 34 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 35 |\u001b[39m\n \u001b[90m 36 |\u001b[39m       \u001b[36mswitch\u001b[39m (tc[\u001b[32m'TC ID'\u001b[39m]) {\n \u001b[90m 37 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts:34:18\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:52:26.204Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-61924--Accessories-category-opens-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-61924--Accessories-category-opens-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-e916b9d6c0062ba28925",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            },
+            {
+              "title": "NAV_012: Verify Home & Kitchen category opens",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Test case implementation not found for TC ID: NAV_012",
+                      "location": {
+                        "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                        "line": 92,
+                        "column": 16
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 12,
+                      "parallelIndex": 3,
+                      "status": "skipped",
+                      "duration": 20405,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:52:30.603Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Test case implementation not found for TC ID: NAV_012",
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "line": 92,
+                            "column": 16
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-871b9-Home-Kitchen-category-opens-chromium\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-5afce9833015c8fdaa04",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            },
+            {
+              "title": "NAV_013: Verify Sports category opens",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Test case implementation not found for TC ID: NAV_013",
+                      "location": {
+                        "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                        "line": 92,
+                        "column": 16
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 13,
+                      "parallelIndex": 4,
+                      "status": "skipped",
+                      "duration": 18760,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:52:30.738Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Test case implementation not found for TC ID: NAV_013",
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "line": 92,
+                            "column": 16
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-d218c-erify-Sports-category-opens-chromium\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-890e30f278be5cdcf0b3",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            },
+            {
+              "title": "NAV_014: Verify Toys category opens",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Test case implementation not found for TC ID: NAV_014",
+                      "location": {
+                        "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                        "line": 92,
+                        "column": 16
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 10,
+                      "parallelIndex": 1,
+                      "status": "skipped",
+                      "duration": 29228,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:52:32.923Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Test case implementation not found for TC ID: NAV_014",
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "line": 92,
+                            "column": 16
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-2f5ac--Verify-Toys-category-opens-chromium\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-7ef5d74bacb4e54649c5",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            },
+            {
+              "title": "NAV_015: Verify Electronics category opens",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Test case implementation not found for TC ID: NAV_015",
+                      "location": {
+                        "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                        "line": 92,
+                        "column": 16
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 14,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 16101,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:52:35.468Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Test case implementation not found for TC ID: NAV_015",
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "line": 92,
+                            "column": 16
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-8663e--Electronics-category-opens-chromium\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-403781d237d4a1e7ef49",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            },
+            {
+              "title": "SEA_016: Verify valid keyword search",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 11,
+                      "parallelIndex": 5,
+                      "status": "failed",
+                      "duration": 21759,
+                      "error": {
+                        "message": "Error: locator.fill: Error: strict mode violation: locator('input[name=\"search\"]') resolved to 2 elements:\n    1) <input value=\"\" type=\"text\" name=\"search\" autocomplete=\"off\" data-autocomplete=\"5\" aria-label=\"Search For Products\" placeholder=\"Search For Products\" data-autocomplete_route=\"extension/maza/product/product/autocomplete\"/> aka getByRole('textbox', { name: 'Search For Products' })\n    2) <input value=\"\" type=\"text\" name=\"search\" aria-label=\"Search For Products\" placeholder=\"Search For Products\"/> aka locator('#entry_217836').getByPlaceholder('Search For Products')\n\nCall log:\n\u001b[2m  - waiting for locator('input[name=\"search\"]')\u001b[22m\n",
+                        "stack": "Error: locator.fill: Error: strict mode violation: locator('input[name=\"search\"]') resolved to 2 elements:\n    1) <input value=\"\" type=\"text\" name=\"search\" autocomplete=\"off\" data-autocomplete=\"5\" aria-label=\"Search For Products\" placeholder=\"Search For Products\" data-autocomplete_route=\"extension/maza/product/product/autocomplete\"/> aka getByRole('textbox', { name: 'Search For Products' })\n    2) <input value=\"\" type=\"text\" name=\"search\" aria-label=\"Search For Products\" placeholder=\"Search For Products\"/> aka locator('#entry_217836').getByPlaceholder('Search For Products')\n\nCall log:\n\u001b[2m  - waiting for locator('input[name=\"search\"]')\u001b[22m\n\n    at C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts:69:54",
+                        "location": {
+                          "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                          "column": 54,
+                          "line": 69
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 67 |\u001b[39m\n \u001b[90m 68 |\u001b[39m         \u001b[36mcase\u001b[39m \u001b[32m'SEA_016'\u001b[39m\u001b[33m:\u001b[39m \u001b[90m// Verify valid keyword search\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 69 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'input[name=\"search\"]'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'Macbook'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 70 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Search'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 71 |\u001b[39m           \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.product-layout'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount\u001b[33m.\u001b[39mgreaterThan(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 72 |\u001b[39m           \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "column": 54,
+                            "line": 69
+                          },
+                          "message": "Error: locator.fill: Error: strict mode violation: locator('input[name=\"search\"]') resolved to 2 elements:\n    1) <input value=\"\" type=\"text\" name=\"search\" autocomplete=\"off\" data-autocomplete=\"5\" aria-label=\"Search For Products\" placeholder=\"Search For Products\" data-autocomplete_route=\"extension/maza/product/product/autocomplete\"/> aka getByRole('textbox', { name: 'Search For Products' })\n    2) <input value=\"\" type=\"text\" name=\"search\" aria-label=\"Search For Products\" placeholder=\"Search For Products\"/> aka locator('#entry_217836').getByPlaceholder('Search For Products')\n\nCall log:\n\u001b[2m  - waiting for locator('input[name=\"search\"]')\u001b[22m\n\n\n\u001b[0m \u001b[90m 67 |\u001b[39m\n \u001b[90m 68 |\u001b[39m         \u001b[36mcase\u001b[39m \u001b[32m'SEA_016'\u001b[39m\u001b[33m:\u001b[39m \u001b[90m// Verify valid keyword search\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 69 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'input[name=\"search\"]'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'Macbook'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 70 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Search'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 71 |\u001b[39m           \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.product-layout'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount\u001b[33m.\u001b[39mgreaterThan(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 72 |\u001b[39m           \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts:69:54\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:52:36.379Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-f89e4-Verify-valid-keyword-search-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-f89e4-Verify-valid-keyword-search-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                        "column": 54,
+                        "line": 69
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-3e205430a09a7a025bd6",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            },
+            {
+              "title": "SEA_017: Verify invalid keyword handling",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 13,
+                      "parallelIndex": 4,
+                      "status": "timedOut",
+                      "duration": 30495,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "column": 18,
+                            "line": 34
+                          },
+                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://ecommerce-playground.lambdatest.io/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 32 |\u001b[39m\n \u001b[90m 33 |\u001b[39m       \u001b[90m// Navigate to the stable demo site before each test\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 34 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 35 |\u001b[39m\n \u001b[90m 36 |\u001b[39m       \u001b[36mswitch\u001b[39m (tc[\u001b[32m'TC ID'\u001b[39m]) {\n \u001b[90m 37 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts:34:18\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:52:50.449Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-84482-fy-invalid-keyword-handling-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-84482-fy-invalid-keyword-handling-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-8ad2742e500fd53e613f",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            },
+            {
+              "title": "SEA_018: Verify search suggestions appear",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 12,
+                      "parallelIndex": 3,
+                      "status": "timedOut",
+                      "duration": 30495,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "column": 18,
+                            "line": 34
+                          },
+                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://ecommerce-playground.lambdatest.io/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 32 |\u001b[39m\n \u001b[90m 33 |\u001b[39m       \u001b[90m// Navigate to the stable demo site before each test\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 34 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 35 |\u001b[39m\n \u001b[90m 36 |\u001b[39m       \u001b[36mswitch\u001b[39m (tc[\u001b[32m'TC ID'\u001b[39m]) {\n \u001b[90m 37 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts:34:18\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:52:51.826Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-a11e2-y-search-suggestions-appear-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-a11e2-y-search-suggestions-appear-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-74390c1b0e7b31033284",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            },
+            {
+              "title": "PROD_019: Verify product cards display image, title and price",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 14,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 40054,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "column": 18,
+                            "line": 34
+                          },
+                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://ecommerce-playground.lambdatest.io/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 32 |\u001b[39m\n \u001b[90m 33 |\u001b[39m       \u001b[90m// Navigate to the stable demo site before each test\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 34 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 35 |\u001b[39m\n \u001b[90m 36 |\u001b[39m       \u001b[36mswitch\u001b[39m (tc[\u001b[32m'TC ID'\u001b[39m]) {\n \u001b[90m 37 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts:34:18\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:52:52.151Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-c5cf1-splay-image-title-and-price-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-d1c9a3050136667b7628",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            },
+            {
+              "title": "PROD_020: Verify product details page opens",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 15,
+                      "parallelIndex": 2,
+                      "status": "timedOut",
+                      "duration": 35878,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "column": 18,
+                            "line": 34
+                          },
+                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://ecommerce-playground.lambdatest.io/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 32 |\u001b[39m\n \u001b[90m 33 |\u001b[39m       \u001b[90m// Navigate to the stable demo site before each test\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 34 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 35 |\u001b[39m\n \u001b[90m 36 |\u001b[39m       \u001b[36mswitch\u001b[39m (tc[\u001b[32m'TC ID'\u001b[39m]) {\n \u001b[90m 37 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts:34:18\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:52:59.640Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-2ae1c--product-details-page-opens-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-effb3a15a0d21af4feed",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            },
+            {
+              "title": "PDP_021: Verify product images are displayed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Test case implementation not found for TC ID: PDP_021",
+                      "location": {
+                        "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                        "line": 92,
+                        "column": 16
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 16,
+                      "parallelIndex": 5,
+                      "status": "skipped",
+                      "duration": 27261,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:52:59.760Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Test case implementation not found for TC ID: PDP_021",
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "line": 92,
+                            "column": 16
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-0a892-roduct-images-are-displayed-chromium\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-ea5226231f7e5136f561",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            },
+            {
+              "title": "PDP_022: Verify price is displayed",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 10,
+                      "parallelIndex": 1,
+                      "status": "timedOut",
+                      "duration": 30511,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "column": 18,
+                            "line": 34
+                          },
+                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://ecommerce-playground.lambdatest.io/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 32 |\u001b[39m\n \u001b[90m 33 |\u001b[39m       \u001b[90m// Navigate to the stable demo site before each test\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 34 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 35 |\u001b[39m\n \u001b[90m 36 |\u001b[39m       \u001b[36mswitch\u001b[39m (tc[\u001b[32m'TC ID'\u001b[39m]) {\n \u001b[90m 37 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts:34:18\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:53:02.354Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-a1e6a-2-Verify-price-is-displayed-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-a1e6a-2-Verify-price-is-displayed-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-1a65da0a5cad584bd5ff",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            },
+            {
+              "title": "PDP_023: Verify delivery information is displayed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Test case implementation not found for TC ID: PDP_023",
+                      "location": {
+                        "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                        "line": 92,
+                        "column": 16
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 17,
+                      "parallelIndex": 4,
+                      "status": "skipped",
+                      "duration": 23253,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:53:21.677Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Test case implementation not found for TC ID: PDP_023",
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "line": 92,
+                            "column": 16
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-8e037-ry-information-is-displayed-chromium\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-3bc8fba863b53817effd",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            },
+            {
+              "title": "FIL_024: Verify price filter works",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Test case implementation not found for TC ID: FIL_024",
+                      "location": {
+                        "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                        "line": 92,
+                        "column": 16
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 18,
+                      "parallelIndex": 3,
+                      "status": "skipped",
+                      "duration": 23018,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:53:23.085Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Test case implementation not found for TC ID: FIL_024",
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "line": 92,
+                            "column": 16
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-a9bd0-4-Verify-price-filter-works-chromium\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-4d12ee650060a1d9e1e1",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            },
+            {
+              "title": "FIL_025: Verify brand filter works",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 16,
+                      "parallelIndex": 5,
+                      "status": "timedOut",
+                      "duration": 30396,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "column": 18,
+                            "line": 34
+                          },
+                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://ecommerce-playground.lambdatest.io/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 32 |\u001b[39m\n \u001b[90m 33 |\u001b[39m       \u001b[90m// Navigate to the stable demo site before each test\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 34 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 35 |\u001b[39m\n \u001b[90m 36 |\u001b[39m       \u001b[36mswitch\u001b[39m (tc[\u001b[32m'TC ID'\u001b[39m]) {\n \u001b[90m 37 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts:34:18\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:53:27.718Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-1bb8f-5-Verify-brand-filter-works-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-1bb8f-5-Verify-brand-filter-works-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-4b9691275f60ab4d902f",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            },
+            {
+              "title": "FIL_026: Verify sort by price low to high",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Test case implementation not found for TC ID: FIL_026",
+                      "location": {
+                        "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                        "line": 92,
+                        "column": 16
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 19,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 30651,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:53:33.388Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Test case implementation not found for TC ID: FIL_026",
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "line": 92,
+                            "column": 16
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-5ec21-y-sort-by-price-low-to-high-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-5ec21-y-sort-by-price-low-to-high-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-143dcbbf4fb935d5b4a6",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            },
+            {
+              "title": "FIL_027: Verify sort by price high to low",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 20,
+                      "parallelIndex": 1,
+                      "status": "timedOut",
+                      "duration": 31315,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "column": 18,
+                            "line": 34
+                          },
+                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://ecommerce-playground.lambdatest.io/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 32 |\u001b[39m\n \u001b[90m 33 |\u001b[39m       \u001b[90m// Navigate to the stable demo site before each test\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 34 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[33mBASE_URL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 35 |\u001b[39m\n \u001b[90m 36 |\u001b[39m       \u001b[36mswitch\u001b[39m (tc[\u001b[32m'TC ID'\u001b[39m]) {\n \u001b[90m 37 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts:34:18\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:53:35.060Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-e993b-y-sort-by-price-high-to-low-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-e993b-y-sort-by-price-high-to-low-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-b1e562dcc5bcda94b10d",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            },
+            {
+              "title": "CART_028: Verify empty cart page",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 21,
+                      "parallelIndex": 2,
+                      "status": "timedOut",
+                      "duration": 30332,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "column": 39,
+                            "line": 81
+                          },
+                          "message": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#cart')\u001b[22m\n\n\n\u001b[0m \u001b[90m 79 |\u001b[39m\n \u001b[90m 80 |\u001b[39m         \u001b[36mcase\u001b[39m \u001b[32m'CART_028'\u001b[39m\u001b[33m:\u001b[39m \u001b[90m// Verify empty cart page\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 81 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'#cart'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 82 |\u001b[39m           \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(\u001b[32m'Your shopping cart is empty!'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 83 |\u001b[39m           \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 84 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts:81:39\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:53:37.967Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-8e414--028-Verify-empty-cart-page-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-8e414--028-Verify-empty-cart-page-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-3b7b3f0285ed7ae1b4e9",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            },
+            {
+              "title": "FOOT_029: Verify footer links navigate correctly",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 17,
+                      "parallelIndex": 4,
+                      "status": "failed",
+                      "duration": 23051,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('footer').getByRole('link', { name: 'About Us' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('footer').getByRole('link', { name: 'About Us' })\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('footer').getByRole('link', { name: 'About Us' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('footer').getByRole('link', { name: 'About Us' })\u001b[22m\n\n    at C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts:88:72",
+                        "location": {
+                          "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                          "column": 72,
+                          "line": 88
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 86 |\u001b[39m           \u001b[36mconst\u001b[39m footer \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'footer'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 87 |\u001b[39m           \u001b[36mawait\u001b[39m footer\u001b[33m.\u001b[39mscrollIntoViewIfNeeded()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 88 |\u001b[39m           \u001b[36mawait\u001b[39m expect(footer\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'About Us'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 89 |\u001b[39m           \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 90 |\u001b[39m\n \u001b[90m 91 |\u001b[39m         \u001b[36mdefault\u001b[39m\u001b[33m:\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "column": 72,
+                            "line": 88
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('footer').getByRole('link', { name: 'About Us' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('footer').getByRole('link', { name: 'About Us' })\u001b[22m\n\n\n\u001b[0m \u001b[90m 86 |\u001b[39m           \u001b[36mconst\u001b[39m footer \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'footer'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 87 |\u001b[39m           \u001b[36mawait\u001b[39m footer\u001b[33m.\u001b[39mscrollIntoViewIfNeeded()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 88 |\u001b[39m           \u001b[36mawait\u001b[39m expect(footer\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'About Us'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 89 |\u001b[39m           \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 90 |\u001b[39m\n \u001b[90m 91 |\u001b[39m         \u001b[36mdefault\u001b[39m\u001b[33m:\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts:88:72\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:53:45.235Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-1ecec-er-links-navigate-correctly-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-1ecec-er-links-navigate-correctly-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                        "column": 72,
+                        "line": 88
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-8c26293ab4b4d79f10da",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            },
+            {
+              "title": "FOOT_030: Verify social links if available",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Test case implementation not found for TC ID: FOOT_030",
+                      "location": {
+                        "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                        "line": 92,
+                        "column": 16
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 18,
+                      "parallelIndex": 3,
+                      "status": "skipped",
+                      "duration": 24900,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-04T12:53:46.371Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "Test case implementation not found for TC ID: FOOT_030",
+                          "location": {
+                            "file": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\tests\\shopsy.spec.ts",
+                            "line": 92,
+                            "column": 16
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Rajeev Kesharwani\\IdeaProjects\\MCP_project_Playwright\\test-results\\shopsy-E-commerce-Demo-Dat-0d6c3-y-social-links-if-available-chromium\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "76f15dada36f400f1c9c-04f75d05fae87d3802e3",
+              "file": "shopsy.spec.ts",
+              "line": 31,
+              "column": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-07-04T12:51:24.308Z",
+    "duration": 167242.546,
+    "expected": 0,
+    "skipped": 12,
+    "unexpected": 21,
+    "flaky": 0
+  }
+}

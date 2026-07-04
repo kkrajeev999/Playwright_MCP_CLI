@@ -1,0 +1,11 @@
+TC ID,Module,Feature,Test Case Description,Prerequisites,Given,When,Then,Test Steps,Expected Result,Actual Result,Status,Priority,Severity,Test Type
+HOME_001,Homepage,Launch Homepage,Verify Shopsy homepage loads successfully,Browser is installed and internet is available,Given the user has opened a web browser,When the user navigates to https://www.shopsy.in,Then the homepage should load successfully,"1. Open browser
+2. Enter https://www.shopsy.in
+3. Press Enter","Homepage displays without errors, logo, search bar, categories and footer are visible",,Not Executed,High,Critical,Functional
+HEAD_001,Header,Logo,Verify clicking the Shopsy logo redirects to homepage,User is on any page of Shopsy,Given the user is on a Shopsy page,When the user clicks the Shopsy logo,Then the user should be redirected to the homepage,"1. Open any page
+2. Click Shopsy logo",Homepage is displayed,,Not Executed,High,Major,Functional
+SRCH_001,Search,Search Box,Verify user can search using a valid keyword,Homepage is loaded,Given the user is on the homepage,When the user enters 'Shoes' in the search box and presses Enter,Then relevant search results should be displayed,"1. Enter Shoes
+2. Press Enter",Search results relevant to 'Shoes' are displayed,,Not Executed,High,Major,Functional
+WOM_001,Women,Category Navigation,Verify navigation to Women category,Homepage is loaded,Given the user is on the homepage,When the user clicks the Women category,Then the Women category page should open,1. Click Women category,"Women category page opens with products, filters and sorting options",,Not Executed,High,Major,Functional
+FOOT_001,Footer,Footer Links,Verify footer links are clickable,Homepage is loaded,Given the user scrolls to the footer,When the user clicks each footer link,Then the respective page should open successfully,"1. Scroll to footer
+2. Click each link",Every footer link opens the expected destination without errors,,Not Executed,Medium,Minor,Functional

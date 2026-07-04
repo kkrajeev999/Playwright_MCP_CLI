@@ -1,0 +1,121 @@
+TC ID,Module,Feature,Test Case Description,Prerequisites,Given,When,Then,Test Steps,Expected Result,Actual Result,Status,Priority,Severity,Test Type
+HOME_001,Homepage,Homepage Load,Verify homepage loads successfully,User has internet access and the website is reachable,Given the user is on the relevant homepage page,When the user performs the action for 'Homepage Load',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Homepage
+3. Perform 'Homepage Load' action
+4. Verify the outcome",homepage loads successfully successfully.,,Not Executed,High,Major,Functional
+HEAD_002,Header,Logo,Verify clicking logo navigates to homepage,User has internet access and the website is reachable,Given the user is on the relevant header page,When the user performs the action for 'Logo',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Header
+3. Perform 'Logo' action
+4. Verify the outcome",clicking logo navigates to homepage successfully.,,Not Executed,High,Major,Functional
+HEAD_003,Header,Search,Verify search box is displayed,User has internet access and the website is reachable,Given the user is on the relevant header page,When the user performs the action for 'Search',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Header
+3. Perform 'Search' action
+4. Verify the outcome",search box is displayed successfully.,,Not Executed,High,Major,Functional
+HEAD_004,Header,Login,Verify Login option is displayed,User has internet access and the website is reachable,Given the user is on the relevant header page,When the user performs the action for 'Login',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Header
+3. Perform 'Login' action
+4. Verify the outcome",Login option is displayed successfully.,,Not Executed,High,Major,Functional
+HEAD_005,Header,Cart,Verify Cart icon is displayed,User has internet access and the website is reachable,Given the user is on the relevant header page,When the user performs the action for 'Cart',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Header
+3. Perform 'Cart' action
+4. Verify the outcome",Cart icon is displayed successfully.,,Not Executed,High,Major,Functional
+NAV_006,Navigation,Women,Verify Women category opens,User has internet access and the website is reachable,Given the user is on the relevant navigation page,When the user performs the action for 'Women',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Navigation
+3. Perform 'Women' action
+4. Verify the outcome",Women category opens successfully.,,Not Executed,High,Major,Functional
+NAV_007,Navigation,Men,Verify Men category opens,User has internet access and the website is reachable,Given the user is on the relevant navigation page,When the user performs the action for 'Men',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Navigation
+3. Perform 'Men' action
+4. Verify the outcome",Men category opens successfully.,,Not Executed,High,Major,Functional
+NAV_008,Navigation,Kids,Verify Kids category opens,User has internet access and the website is reachable,Given the user is on the relevant navigation page,When the user performs the action for 'Kids',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Navigation
+3. Perform 'Kids' action
+4. Verify the outcome",Kids category opens successfully.,,Not Executed,High,Major,Functional
+NAV_009,Navigation,Footwear,Verify Footwear category opens,User has internet access and the website is reachable,Given the user is on the relevant navigation page,When the user performs the action for 'Footwear',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Navigation
+3. Perform 'Footwear' action
+4. Verify the outcome",Footwear category opens successfully.,,Not Executed,High,Major,Functional
+NAV_010,Navigation,Beauty,Verify Beauty category opens,User has internet access and the website is reachable,Given the user is on the relevant navigation page,When the user performs the action for 'Beauty',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Navigation
+3. Perform 'Beauty' action
+4. Verify the outcome",Beauty category opens successfully.,,Not Executed,High,Major,Functional
+NAV_011,Navigation,Accessories,Verify Accessories category opens,User has internet access and the website is reachable,Given the user is on the relevant navigation page,When the user performs the action for 'Accessories',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Navigation
+3. Perform 'Accessories' action
+4. Verify the outcome",Accessories category opens successfully.,,Not Executed,High,Major,Functional
+NAV_012,Navigation,Home & Kitchen,Verify Home & Kitchen category opens,User has internet access and the website is reachable,Given the user is on the relevant navigation page,When the user performs the action for 'Home & Kitchen',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Navigation
+3. Perform 'Home & Kitchen' action
+4. Verify the outcome",Home & Kitchen category opens successfully.,,Not Executed,High,Major,Functional
+NAV_013,Navigation,Sports,Verify Sports category opens,User has internet access and the website is reachable,Given the user is on the relevant navigation page,When the user performs the action for 'Sports',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Navigation
+3. Perform 'Sports' action
+4. Verify the outcome",Sports category opens successfully.,,Not Executed,High,Major,Functional
+NAV_014,Navigation,Toys,Verify Toys category opens,User has internet access and the website is reachable,Given the user is on the relevant navigation page,When the user performs the action for 'Toys',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Navigation
+3. Perform 'Toys' action
+4. Verify the outcome",Toys category opens successfully.,,Not Executed,High,Major,Functional
+NAV_015,Navigation,Electronics,Verify Electronics category opens,User has internet access and the website is reachable,Given the user is on the relevant navigation page,When the user performs the action for 'Electronics',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Navigation
+3. Perform 'Electronics' action
+4. Verify the outcome",Electronics category opens successfully.,,Not Executed,High,Major,Functional
+SEA_016,Search,Keyword Search,Verify valid keyword search,User has internet access and the website is reachable,Given the user is on the relevant search page,When the user performs the action for 'Keyword Search',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Search
+3. Perform 'Keyword Search' action
+4. Verify the outcome",valid keyword search successfully.,,Not Executed,High,Major,Functional
+SEA_017,Search,Invalid Search,Verify invalid keyword handling,User has internet access and the website is reachable,Given the user is on the relevant search page,When the user performs the action for 'Invalid Search',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Search
+3. Perform 'Invalid Search' action
+4. Verify the outcome",invalid keyword handling successfully.,,Not Executed,High,Major,Functional
+SEA_018,Search,Autocomplete,Verify search suggestions appear,User has internet access and the website is reachable,Given the user is on the relevant search page,When the user performs the action for 'Autocomplete',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Search
+3. Perform 'Autocomplete' action
+4. Verify the outcome",search suggestions appear successfully.,,Not Executed,High,Major,Functional
+PROD_019,Product Listing,Product Card,"Verify product cards display image, title and price",User has internet access and the website is reachable,Given the user is on the relevant product listing page,When the user performs the action for 'Product Card',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Product Listing
+3. Perform 'Product Card' action
+4. Verify the outcome","product cards display image, title and price successfully.",,Not Executed,High,Major,Functional
+PROD_020,Product Listing,Open PDP,Verify product details page opens,User has internet access and the website is reachable,Given the user is on the relevant product listing page,When the user performs the action for 'Open PDP',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Product Listing
+3. Perform 'Open PDP' action
+4. Verify the outcome",product details page opens successfully.,,Not Executed,High,Major,Functional
+PDP_021,Product Details,Images,Verify product images are displayed,User has internet access and the website is reachable,Given the user is on the relevant product details page,When the user performs the action for 'Images',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Product Details
+3. Perform 'Images' action
+4. Verify the outcome",product images are displayed successfully.,,Not Executed,High,Major,Functional
+PDP_022,Product Details,Price,Verify price is displayed,User has internet access and the website is reachable,Given the user is on the relevant product details page,When the user performs the action for 'Price',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Product Details
+3. Perform 'Price' action
+4. Verify the outcome",price is displayed successfully.,,Not Executed,High,Major,Functional
+PDP_023,Product Details,Delivery,Verify delivery information is displayed,User has internet access and the website is reachable,Given the user is on the relevant product details page,When the user performs the action for 'Delivery',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Product Details
+3. Perform 'Delivery' action
+4. Verify the outcome",delivery information is displayed successfully.,,Not Executed,High,Major,Functional
+FIL_024,Filters,Price Filter,Verify price filter works,User has internet access and the website is reachable,Given the user is on the relevant filters page,When the user performs the action for 'Price Filter',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Filters
+3. Perform 'Price Filter' action
+4. Verify the outcome",price filter works successfully.,,Not Executed,High,Major,Functional
+FIL_025,Filters,Brand Filter,Verify brand filter works,User has internet access and the website is reachable,Given the user is on the relevant filters page,When the user performs the action for 'Brand Filter',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Filters
+3. Perform 'Brand Filter' action
+4. Verify the outcome",brand filter works successfully.,,Not Executed,High,Major,Functional
+FIL_026,Sorting,Sort Low to High,Verify sort by price low to high,User has internet access and the website is reachable,Given the user is on the relevant sorting page,When the user performs the action for 'Sort Low to High',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Sorting
+3. Perform 'Sort Low to High' action
+4. Verify the outcome",sort by price low to high successfully.,,Not Executed,High,Major,Functional
+FIL_027,Sorting,Sort High to Low,Verify sort by price high to low,User has internet access and the website is reachable,Given the user is on the relevant sorting page,When the user performs the action for 'Sort High to Low',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Sorting
+3. Perform 'Sort High to Low' action
+4. Verify the outcome",sort by price high to low successfully.,,Not Executed,High,Major,Functional
+CART_028,Cart,Empty Cart,Verify empty cart page,User has internet access and the website is reachable,Given the user is on the relevant cart page,When the user performs the action for 'Empty Cart',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Cart
+3. Perform 'Empty Cart' action
+4. Verify the outcome",empty cart page successfully.,,Not Executed,High,Major,Functional
+FOOT_029,Footer,Footer Links,Verify footer links navigate correctly,User has internet access and the website is reachable,Given the user is on the relevant footer page,When the user performs the action for 'Footer Links',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Footer
+3. Perform 'Footer Links' action
+4. Verify the outcome",footer links navigate correctly successfully.,,Not Executed,High,Major,Functional
+FOOT_030,Footer,Social Links,Verify social links if available,User has internet access and the website is reachable,Given the user is on the relevant footer page,When the user performs the action for 'Social Links',Then the application should respond as expected,"1. Open https://www.shopsy.in
+2. Navigate to Footer
+3. Perform 'Social Links' action
+4. Verify the outcome",social links if available successfully.,,Not Executed,High,Major,Functional
